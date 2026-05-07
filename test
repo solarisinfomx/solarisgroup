@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Site</title>
+</head>
+<body>
+
+<h1 data-netlify-editable="title">Welcome to My Site</h1>
+
+<p data-netlify-editable="description">
+This is my editable content.
+</p>
+
+</body>
+</html>
